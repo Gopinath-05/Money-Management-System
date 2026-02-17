@@ -1,0 +1,5 @@
+node_modules
+# .env (Uncomment to exclude from git)
+# .env
+.DS_Store
+dist
